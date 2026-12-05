@@ -13,7 +13,7 @@ export default function Navbar() {
             Bosh sahifa
           </Link>
 
-          <a href="#expenses" className="transition hover:text-blue-600">
+          <a href="/expenses" className="transition hover:text-blue-600">
             Xarajatlar
           </a>
         </div>
