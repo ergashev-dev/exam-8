@@ -41,7 +41,7 @@ export default async function ExpensesPage({
   params.set("page", page);
 
   const res = await fetch(
-    `${process.env.NEXT_PUBLIC_BASE_URL}/api/expenses?${params.toString()}`,
+    `${process.env.BASE_URL}/api/expenses?${params.toString()}`,
     { cache: "no-store" }
   );
 
